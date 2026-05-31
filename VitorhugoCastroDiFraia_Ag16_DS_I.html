@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>SmartSpend - Otimização de Gastos</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Framework W3.CSS e Ícones Font Awesome -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        body, h1, h2, h3, h4, h5, h6 { font-family: "Segoe UI", Arial, sans-serif; }
+        .w3-sidebar { z-index: 3; width: 260px; top: 0; bottom: 0; }
+        main { margin-left: 260px; }
+        section { padding: 80px 16px; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
+        .logo-img { max-width: 120px; margin-bottom: 15px; }
+        
+        /* Estilos do Slideshow */
+        .mySlides { display: none; }
+        .slide-container { max-width: 800px; margin: auto; position: relative; }
+
+        @media (max-width: 992px) {
+            main { margin-left: 0; }
+            .w3-sidebar { display: none; }
+        }
+    </style>
+</head>
+<body class="w3-light-grey">
+
+<!-- SIDEBAR -->
+<nav class="w3-sidebar w3-bar-block w3-collapse w3-dark-grey w3-animate-left w3-card" id="mySidebar">
+  <div class="w3-container w3-padding-32 w3-blue-grey">
+    <h3 class="w3-center"><b>SmartSpend</b></h3>
+  </div>
+  <a href="#home" class="w3-bar-item w3-button w3-padding-16 w3-hover-blue"><i class="fa fa-home fa-fw w3-margin-right"></i>HOME</a> 
+  <a href="#servicos" class="w3-bar-item w3-button w3-padding-16 w3-hover-blue"><i class="fa fa-briefcase fa-fw w3-margin-right"></i>SERVIÇOS / PRODUTOS</a>
+  <a href="#parceiros" class="w3-bar-item w3-button w3-padding-16 w3-hover-blue"><i class="fa fa-handshake-o fa-fw w3-margin-right"></i>PARCEIROS</a> 
+  <a href="#faq" class="w3-bar-item w3-button w3-padding-16 w3-hover-blue"><i class="fa fa-question-circle fa-fw w3-margin-right"></i>FAQ</a>
+</nav>
+
+<!-- Overlay mobile -->
+<div class="w3-overlay w3-hide-large w3-animate-opacity" onclick="w3_close()" style="cursor:pointer" title="Fechar Menu" id="myOverlay"></div>
+
+<main class="w3-main">
+
+  <!-- Header Mobile -->
+  <header class="w3-container w3-blue-grey w3-hide-large w3-padding-16">
+    <span class="w3-button w3-blue-grey w3-xlarge w3-left" onclick="w3_open()"><i class="fa fa-bars"></i></span>
+    <span class="w3-right w3-xlarge">SmartSpend</span>
+  </header>
+
+  <!-- ==================== SEÇÃO 1: HOME ==================== -->
+  <section id="home" class="w3-container">
+    <header class="w3-center">
+        <img src="imagens/logo.png" alt="Logotipo SmartSpend" class="w3-image logo-img">
+        <h1 class="w3-xxxlarge w3-text-blue-grey"><b>SmartSpend</b></h1>
+        <p class="w3-xlarge w3-text-grey"><i>Inteligência Financeira: Gaste Menos, Lucre Mais.</i></p>
+    </header>
+    <div class="w3-row-padding w3-margin-top">
+        <div class="w3-col l7 m12">
+            <h2 class="w3-border-bottom w3-border-blue-grey w3-padding-12">Quem Somos</h2>
+            <p>A <b>SmartSpend</b> foca na redução de custos operacionais com algoritmos avançados e auditoria humana.</p>
+            <h3>Diretrizes</h3>
+            <ul class="w3-ul w3-card w3-white">
+                <li><b>Missão:</b> Eficiência financeira total.</li>
+                <li><b>Visão:</b> Liderança em inteligência de gastos.</li>
+            </ul>
+        </div>
+        <div class="w3-col l5 m12 w3-center">
+            <img src="imagens/grafico_gastos.jpg" alt="Gráfico" class="w3-round w3-image w3-card-4" style="width:100%; max-width:400px;">
+        </div>
+    </div>
+  </section>
+
+  <!-- ==================== SEÇÃO 2: SERVIÇOS (SLIDESHOW) ==================== -->
+  <section id="servicos" class="w3-container w3-light-grey">
+    <!-- Cabeçalho Exigido -->
+    <header class="w3-center w3-padding-32">
+        <img src="imagens/logo.png" alt="Logotipo" class="w3-image logo-img">
+        <h2 class="w3-xxlarge w3-text-blue-grey"><b>Nossos Serviços</b></h2>
+        <p class="w3-text-grey">Soluções sob medida para a saúde financeira do seu negócio.</p>
+    </header>
+
+    <!-- Área Principal com Slideshow -->
+    <div class="slide-container w3-card-4">
+        <!-- Slide 1 -->
+        <div class="mySlides w3-animate-right">
+            <img src="imagens/servico1.jpg" style="width:100%">
+            <div class="w3-container w3-white w3-padding-16">
+                <h4><b>Auditoria de Contratos</b></h4>
+                <p>Analisamos cláusula por cláusula para reduzir tarifas e eliminar cobranças indevidas.</p>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="mySlides w3-animate-right">
+            <img src="imagens/servico2.jpg" style="width:100%">
+            <div class="w3-container w3-white w3-padding-16">
+                <h4><b>Gestão de Assinaturas (SaaS)</b></h4>
+                <p>Identificamos softwares ociosos e otimizamos o licenciamento da sua empresa.</p>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="mySlides w3-animate-right">
+            <img src="imagens/servico3.jpg" style="width:100%">
+            <div class="w3-container w3-white w3-padding-16">
+                <h4><b>Planejamento Tributário</b></h4>
+                <p>Estratégias legais para diminuir a carga de impostos e recuperar créditos fiscais.</p>
+            </div>
+        </div>
+
+        <!-- Botões do Slideshow -->
+        <button class="w3-button w3-black w3-display-left" onclick="plusDivs(-1)">&#10094;</button>
+        <button class="w3-button w3-black w3-display-right" onclick="plusDivs(1)">&#10095;</button>
+    </div>
+
+    <!-- Rodapé da Seção -->
+    <footer class="w3-center w3-padding-32">
+        <p><i class="fa fa-envelope"></i> vcastrodifraia@icloud.com | <i class="fa fa-phone"></i> (11) 97666-3168</p>
+        <div class="w3-xlarge">
+            <a href="https://facebook.com/SmartSpend" target="_blank" class="w3-text-blue-grey w3-hover-text-blue w3-margin-right" title="Facebook @SmartSpend"><i class="fa fa-facebook-official"></i></a>
+            <a href="https://instagram.com/SmartSpend" target="_blank" class="w3-text-blue-grey w3-hover-text-purple w3-margin-right" title="Instagram @SmartSpend"><i class="fa fa-instagram"></i></a>
+            <a href="https://linkedin.com/company/SmartSpend" target="_blank" class="w3-text-blue-grey w3-hover-text-indigo" title="LinkedIn @SmartSpend"><i class="fa fa-linkedin"></i></a>
+        </div>
+    </footer>
+  </section>
+
+  <!-- ==================== SEÇÃO 3: PARCEIROS ==================== -->
+  <section id="parceiros" class="w3-container w3-white">
+    <header class="w3-center">
+        <img src="imagens/logo.png" alt="Logotipo" class="w3-image logo-img">
+        <h2 class="w3-xxlarge w3-text-blue-grey"><b>Nossos Parceiros</b></h2>
+    </header>
+    <div class="w3-row-padding w3-center w3-margin-top">
+        <div class="w3-col l3 m6 w3-margin-bottom">
+            <div class="w3-card w3-padding-24 w3-light-grey">
+                <img src="imagens/parceiro_banco.png" alt="Banco Alpha" style="height:60px;">
+                <h4>Banco Alpha</h4>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- ==================== SEÇÃO 4: FAQ ==================== -->
+  <section id="faq" class="w3-container">
+    <header class="w3-center">
+        <img src="imagens/logo.png" alt="Logotipo" class="w3-image logo-img">
+        <h2 class="w3-xxlarge w3-text-blue-grey"><b>Perguntas Frequentes</b></h2>
+    </header>
+    <div class="w3-content w3-margin-top" style="max-width:800px">
+        <button onclick="toggleFaq('p1')" class="w3-button w3-block w3-left-align w3-white w3-card w3-margin-bottom"><b>1. Como funciona?</b></button>
+        <div id="p1" class="w3-hide w3-container w3-padding-16"><p>Reduzimos gastos e cobramos sobre o êxito.</p></div>
+    </div>
+  </section>
+
+  <!-- ==================== RODAPÉ GLOBAL ==================== -->
+  <footer class="w3-container w3-padding-48 w3-blue-grey w3-center">
+    <div class="w3-row-padding">
+        <div class="w3-third w3-margin-bottom">
+            <h4><i class="fa fa-envelope w3-margin-right"></i> Contato Comercial</h4>
+            <p>vcastrodifraia@icloud.com</p>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+            <h4><i class="fa fa-phone w3-margin-right"></i> Telefone / WhatsApp</h4>
+            <p>(11) 97666-3168</p>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+            <h4><i class="fa fa-share-alt w3-margin-right"></i> Redes Sociais</h4>
+            <p>
+                <a href="https://linkedin.com/company/SmartSpend" target="_blank" class="w3-button w3-indigo w3-circle w3-margin-right" title="LinkedIn @SmartSpend"><i class="fa fa-linkedin"></i></a>
+                <a href="https://instagram.com/SmartSpend" target="_blank" class="w3-button w3-purple w3-circle w3-margin-right" title="Instagram @SmartSpend"><i class="fa fa-instagram"></i></a>
+                <a href="https://facebook.com/SmartSpend" target="_blank" class="w3-button w3-blue w3-circle" title="Facebook @SmartSpend"><i class="fa fa-facebook"></i></a>
+            </p>
+        </div>
+    </div>
+    <hr class="w3-border-grey" style="margin:20px 0">
+    <p class="w3-small">SmartSpend Otimização Finanças LTDA. | Av. Paulista, 1200, Bela Vista - São Paulo/SP</p>
+    <p class="w3-tiny w3-text-light-grey">© Projeto CPS - Desenvolvido utilizando W3.CSS</p>
+  </footer>
+
+</main>
+
+<script>
+// Menu Lateral
+function w3_open() {
+  document.getElementById("mySidebar").style.display = "block";
+  document.getElementById("myOverlay").style.display = "block";
+}
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+  document.getElementById("myOverlay").style.display = "none";
+}
+
+// Lógica do FAQ
+function toggleFaq(id) {
+  var x = document.getElementById(id);
+  if (x.className.indexOf("w3-show") == -1) { x.className += " w3-show"; } 
+  else { x.className = x.className.replace(" w3-show", ""); }
+}
+
+// LÓGICA DO SLIDESHOW (AGENDA 16)
+var slideIndex = 1;
+showDivs(slideIndex);
+
+function plusDivs(n) {
+  showDivs(slideIndex += n);
+}
+
+function showDivs(n) {
+  var i;
+  var x = document.getElementsByClassName("mySlides");
+  if (n > x.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = x.length}
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";  
+  }
+  x[slideIndex-1].style.display = "block";  
+}
+</script>
+
+</body>
+</html>
